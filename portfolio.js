@@ -1,5 +1,8 @@
 const portfolio = {
   headline: [
+    { value: "22", suffix: "", label: "Navarasa speakers recorded across 11 Indic languages" },
+    { value: "467", suffix: "", label: "Navarasa audition clips screened by the pipeline" },
+    { value: "30", suffix: "/30", label: "Navarasa casting slots with passing candidates at screening" },
     { value: "50", suffix: "+", label: "people trained across AI evaluation programs" },
     { value: "400", suffix: "+", label: "tools evaluated end to end" },
     { value: "9", suffix: "", label: "enterprise platforms covered in a single validation push" },
@@ -19,6 +22,7 @@ const portfolio = {
     {
       theme: "People & enablement",
       items: [
+        { value: "22", label: "Navarasa speakers briefed, paired and queued for studio recording across 11 Indic languages" },
         { value: "50+", label: "people trained on evaluation work to date" },
         { value: "30+", label: "people given structured knowledge transfer" },
         { value: "23", label: "annotators led directly, with daily syncs" },
@@ -31,6 +35,9 @@ const portfolio = {
     {
       theme: "Scale & delivery",
       items: [
+        { value: "30/30", label: "Navarasa casting slots with passing candidates across 12 languages on 14 Dec 2026" },
+        { value: "380", label: "eligible Navarasa records reconciled to Draft on 14 Dec 2026" },
+        { value: "60", label: "Navarasa reviewer selections reconciled to the delivery tracker on 14 Dec 2026" },
         { value: "2,000", label: "contributed to tasks delivered in 72 hours" },
         { value: "400+", label: "tools validated across 9 platforms" },
         { value: "~100k", label: "task scale the quality rubric was designed to support" },
@@ -45,6 +52,8 @@ const portfolio = {
     {
       theme: "Quality & accuracy",
       items: [
+        { value: "467", label: "Navarasa audition clips screened as of 14 Dec 2026. 398 passed, 59 needed re-recording and 10 needed listening" },
+        { value: "346", label: "Navarasa recordings cross-checked for recording type, codec, sample rate and duration" },
         { value: "93%", label: "annotator accuracy on tool evaluations" },
         { value: "90%", label: "coherence held across the synthetic database" },
         { value: "90%", label: "accuracy on the rubrics and narratives I authored" },
@@ -56,6 +65,7 @@ const portfolio = {
     {
       theme: "Speed",
       items: [
+        { value: "5 min", label: "polling interval for Navarasa tracker changes" },
         { value: "2 days", label: "to architect and ship the chat evaluation environment" },
         { value: "1.5 days", label: "to validate 400+ tools with a 23-person team" },
         { value: "2 days", label: "to build QC onboarding from scratch, mid-project" },
@@ -80,8 +90,13 @@ const portfolio = {
       name: "Project Navarasa",
       role: "Studio Operations · Voice Data Quality & Automation",
       summary:
-        "I ran on-site voice collection for 22 speakers across 11 Indic languages. I paired speakers, managed the recording queue, briefed participants, designed the conversation topics and coordinated takes with the sound engineer. I wrote the studio and performer guidelines and built pipelines for audition screening, audio metadata and review-to-delivery tracking. By 14 Dec 2026, the audition dashboard recorded 467 clips screened: 398 passed automated checks, 59 were flagged for re-recording and 10 needed manual listening.",
-      stats: ["22 studio speakers", "11 Indic languages recorded", "467 audition clips screened"],
+        "I ran on-site recording for 22 speakers across 11 Indic languages. I assigned conversation pairs, managed the session queue, briefed speakers and coordinated takes with the sound engineer. I designed the conversation topics and wrote the performer and studio guidelines, turning pilot feedback on emotion, whispers and other sound cues into direction the crew could apply in the booth.",
+      details: [
+        "I built the audition pipeline to check duration, speech level and spoken language. It uses audio fingerprints to skip unchanged clips, measures technical metadata for the catalog, and gives reviewers per-language ranked shortlists with failure reasons. A separate metadata workflow flags uncertain cases for manual listening.",
+        "I built the supply dashboard and automated the handoff from screening through Draft review to the delivery tracker. A scheduled laptop job and Google Apps Script apply incremental updates, prevent duplicate entries and log discrepancies for follow-up.",
+        "On 14 Dec 2026, the dashboard showed 467 audition clips screened: 398 passed automated checks, 59 needed re-recording and 10 needed listening. Passing candidates covered all 30 casting slots across the broader 12-language program. The tracker reconciliation matched 380 eligible records to Draft and all 60 reviewer selections to the delivery tracker.",
+      ],
+      stats: ["22 studio speakers", "11 Indic languages recorded", "467 auditions screened", "30/30 casting slots covered"],
     },
     {
       name: "Snowflake",
@@ -204,6 +219,7 @@ function renderProjects() {
           </div>
           <div class="project-copy">
             <p>${project.summary}</p>
+            ${(project.details ?? []).map((detail) => `<p>${detail}</p>`).join("")}
             <div class="project-tags">
               ${project.stats.map((stat) => `<span>${stat}</span>`).join("")}
             </div>
