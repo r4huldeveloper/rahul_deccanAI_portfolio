@@ -77,6 +77,13 @@ const portfolio = {
   ],
   projects: [
     {
+      name: "Project Navarasa",
+      role: "Studio Operations · Voice Data Quality & Automation",
+      summary:
+        "I ran on-site voice collection for 22 speakers across 11 Indic languages. I paired speakers, managed the recording queue, briefed participants, designed the conversation topics and coordinated takes with the sound engineer. I wrote the studio and performer guidelines and built pipelines for audition screening, audio metadata and review-to-delivery tracking. By 14 Dec 2026, the audition dashboard recorded 467 clips screened: 398 passed automated checks, 59 were flagged for re-recording and 10 needed manual listening.",
+      stats: ["22 studio speakers", "11 Indic languages recorded", "467 audition clips screened"],
+    },
+    {
       name: "Snowflake",
       role: "APM · Platform & Evaluation Operations",
       summary:
