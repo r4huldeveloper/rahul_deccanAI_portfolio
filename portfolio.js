@@ -1,6 +1,6 @@
 const portfolio = {
   headline: [
-    { value: "74", suffix: "", label: "Larva conversations delivered to the client after QC and transcription, across 14 Indic languages" },
+    { value: "~15", suffix: "", label: "Larva conversation samples being sent in the initial client batch" },
     { value: "40", suffix: "x", label: "platform request-limit increase triggered by my Larva root cause analysis" },
     { value: "6", suffix: "", label: "Larva supply channels set up and run in parallel within 9 days" },
     { value: "467", suffix: "", label: "Navarasa audition clips screened by the pipeline" },
@@ -57,7 +57,7 @@ const portfolio = {
       theme: "Quality & accuracy",
       items: [
         { value: "35%", label: "of vendor recordings (28 of 81) flagged below 48 kHz before payment" },
-        { value: "74", label: "Larva samples delivered with per-file echo and noise QC verdicts" },
+        { value: "74", label: "Larva samples documented in the master sheet with per-file echo and noise QC verdicts" },
         { value: "1", label: "Hindi transcript attached to Marathi audio that I caught before review" },
         { value: "467", label: "Navarasa audition clips screened as of 14 Dec 2026. 398 passed, 59 needed re-recording and 10 needed listening" },
         { value: "346", label: "Navarasa recordings cross-checked for recording type, codec, sample rate and duration" },
@@ -72,7 +72,7 @@ const portfolio = {
     {
       theme: "Speed",
       items: [
-        { value: "9 days", label: "from Larva's studio pilot to client delivery" },
+        { value: "9 days", label: "to bring 6 Larva recording channels online" },
         { value: "Same night", label: "delivery for new Sindhi and partner-language recordings" },
         { value: "5 min", label: "polling interval for Navarasa tracker changes" },
         { value: "2 days", label: "to architect and ship the chat evaluation environment" },
@@ -106,16 +106,16 @@ const portfolio = {
       name: "Project Larva",
       role: "APM · Multilingual Speech Data Operations",
       summary:
-        "I owned the pilot through delivery for an enterprise AI client's two-speaker conversational speech dataset. In 9 days, I delivered 74 QC-graded, transcribed conversations (9.16 hours, 14 languages, 74 unique speakers). I set up 6 recording channels, diagnosed a platform limit that engineering raised 40x, and tied vendor payments to QC approval.",
+        "I led the studio pilot and prepared the initial client batch for an enterprise AI client's two-speaker conversational speech dataset. About 15 samples are being sent in this first batch. I set up 6 recording channels, diagnosed a platform limit that engineering raised 40x, and tied vendor payments to QC approval.",
       details: [
         "I ran the Hyderabad studio pilot on 9 Dec. We invited 30 speakers and the payment summary records 20 who recorded, with 11 paired batches across 11 languages in the speaker registry. I briefed speakers, assigned pairs, managed the queue and coordinated takes. I used the operator's talkback mic as the second input and iterated from mono MP3 to stereo WAV to meet the 48 kHz, one-speaker-per-channel spec. I closed payouts for 26 people, totalling ₹37,800.",
         "I onboarded the BPO team, 2 external vendors, a language partner and internal contributors. I wrote the login and recording guides, updated the session guide when 3 pre-recording checks became mandatory, and created language-specific and shared guidelines plus a 15-scenario topic guide. I ran live support calls and tracked platform invites.",
         "I traced the first BPO collection failure to a per-IP request limit on a floor that shared one IP. Engineering raised the limit from 150 to 6,000 requests. I moved recording to work from home so collection could continue.",
         "I ran 6 supply channels in parallel and mapped contributors by language. I added Punjabi, Urdu and Dogri with a target of 2 recordings per language, each 5 to 15 minutes. I found replacement Sindhi recorders and got recordings the same night.",
         "I reviewed vendor audio file by file and sent feedback. I flagged 28 of 81 recordings (35%) below 48 kHz before they counted toward payment. I set up an AI-assisted intake pipeline and live QC and payment tracker that handled 179 recordings and 16.33 hours across 20 repeated exports with zero duplicate downloads.",
-        "I compiled the delivery sheet with audio specs, speaker channels, topics, per-file echo and noise verdicts, segment-level transcripts and metadata. I launched a transcription audit with 28 native-language reviewers across 13 languages, wrote the reviewer guide from a screen recording, and caught a Hindi transcript attached to Marathi audio before review.",
+        "I compiled a master sheet of 74 conversations covering 9.16 hours, 14 languages and 74 unique speakers. It records audio specs, speaker channels, topics, per-file echo and noise verdicts, segment-level transcripts and metadata. I launched a transcription audit with 28 native-language reviewers across 13 languages, wrote the reviewer guide from a screen recording, and caught a Hindi transcript attached to Marathi audio before review.",
       ],
-      stats: ["74 samples delivered", "9.16 h", "14 languages", "74 speakers", "6 supply channels", "40x platform fix", "35% below spec flagged", "9 days"],
+      stats: ["~15 samples in the initial client batch", "74 samples in the master sheet", "6 supply channels in 9 days", "40x platform fix", "35% below spec flagged"],
     },
     {
       name: "Project Navarasa",
