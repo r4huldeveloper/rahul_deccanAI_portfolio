@@ -1,12 +1,14 @@
 const portfolio = {
   headline: [
-    { value: "22", suffix: "", label: "Navarasa speakers recorded across 11 Indic languages" },
+    { value: "74", suffix: "", label: "Larva conversations delivered to the client after QC and transcription, across 14 Indic languages" },
+    { value: "40", suffix: "x", label: "platform request-limit increase triggered by my Larva root cause analysis" },
+    { value: "6", suffix: "", label: "Larva supply channels set up and run in parallel within 9 days" },
     { value: "467", suffix: "", label: "Navarasa audition clips screened by the pipeline" },
     { value: "30", suffix: "/30", label: "Navarasa casting slots with passing candidates at screening" },
     { value: "50", suffix: "+", label: "people trained across AI evaluation programs" },
     { value: "400", suffix: "+", label: "tools evaluated end to end" },
     { value: "9", suffix: "", label: "enterprise platforms covered in a single validation push" },
-    { value: "2,000", suffix: " tasks", label: "Contributed to delivered inside a 72-hour window" },
+    { value: "2,000", suffix: " tasks", label: "delivered in 72 hours with my support" },
     { value: "93", suffix: "%", label: "annotator accuracy reached after enablement" },
     { value: "200", suffix: "+", label: "benchmark prompts authored for frontier-model testing" },
     { value: "100", suffix: "GB", label: "of live enterprise data turned into prompt pipelines" },
@@ -22,7 +24,9 @@ const portfolio = {
     {
       theme: "People & enablement",
       items: [
-        { value: "22", label: "Navarasa speakers briefed, paired and queued for studio recording across 11 Indic languages" },
+        { value: "6", label: "Larva supply channels onboarded onto the recording platform: studio, BPO, 2 external vendors, a language partner and internal contributors" },
+        { value: "5", label: "onboarding and training assets I wrote for Larva recorders and vendors" },
+        { value: "28", label: "internal reviewers staffed across 13 languages for the Larva transcription audit" },
         { value: "50+", label: "people trained on evaluation work to date" },
         { value: "30+", label: "people given structured knowledge transfer" },
         { value: "23", label: "annotators led directly, with daily syncs" },
@@ -52,6 +56,9 @@ const portfolio = {
     {
       theme: "Quality & accuracy",
       items: [
+        { value: "35%", label: "of vendor recordings (28 of 81) flagged below 48 kHz before payment" },
+        { value: "74", label: "Larva samples delivered with per-file echo and noise QC verdicts" },
+        { value: "1", label: "Hindi transcript attached to Marathi audio that I caught before review" },
         { value: "467", label: "Navarasa audition clips screened as of 14 Dec 2026. 398 passed, 59 needed re-recording and 10 needed listening" },
         { value: "346", label: "Navarasa recordings cross-checked for recording type, codec, sample rate and duration" },
         { value: "93%", label: "annotator accuracy on tool evaluations" },
@@ -65,12 +72,21 @@ const portfolio = {
     {
       theme: "Speed",
       items: [
+        { value: "9 days", label: "from Larva's studio pilot to client delivery" },
+        { value: "Same night", label: "delivery for new Sindhi and partner-language recordings" },
         { value: "5 min", label: "polling interval for Navarasa tracker changes" },
         { value: "2 days", label: "to architect and ship the chat evaluation environment" },
         { value: "1.5 days", label: "to validate 400+ tools with a 23-person team" },
         { value: "2 days", label: "to build QC onboarding from scratch, mid-project" },
         { value: "72 hrs", label: "to clear a 2,000-task delivery backlog" },
         { value: "1 page", label: "research digests replacing full paper reads for stakeholders" },
+      ],
+    },
+    {
+      theme: "Systems",
+      items: [
+        { value: "40x", label: "increase in the per-IP request limit (150 to 6,000) after my Larva root cause analysis" },
+        { value: "0", label: "duplicate downloads across 20 repeated exports (179 recordings, 16.33 h)" },
       ],
     },
     {
@@ -87,16 +103,31 @@ const portfolio = {
   ],
   projects: [
     {
-      name: "Project Navarasa",
-      role: "Studio Operations · Voice Data Quality & Automation",
+      name: "Project Larva",
+      role: "APM · Multilingual Speech Data Operations",
       summary:
-        "I ran on-site recording for 22 speakers across 11 Indic languages. I assigned conversation pairs, managed the session queue, briefed speakers and coordinated takes with the sound engineer. I designed the conversation topics and wrote the performer and studio guidelines, turning pilot feedback on emotion, whispers and other sound cues into direction the crew could apply in the booth.",
+        "I owned the pilot through delivery for an enterprise AI client's two-speaker conversational speech dataset. In 9 days, I delivered 74 QC-graded, transcribed conversations (9.16 hours, 14 languages, 74 unique speakers). I set up 6 recording channels, diagnosed a platform limit that engineering raised 40x, and tied vendor payments to QC approval.",
+      details: [
+        "I ran the Hyderabad studio pilot on 9 Dec. We invited 30 speakers and the payment summary records 20 who recorded, with 11 paired batches across 11 languages in the speaker registry. I briefed speakers, assigned pairs, managed the queue and coordinated takes. I used the operator's talkback mic as the second input and iterated from mono MP3 to stereo WAV to meet the 48 kHz, one-speaker-per-channel spec. I closed payouts for 26 people, totalling ₹37,800.",
+        "I onboarded the BPO team, 2 external vendors, a language partner and internal contributors. I wrote the login and recording guides, updated the session guide when 3 pre-recording checks became mandatory, and created language-specific and shared guidelines plus a 15-scenario topic guide. I ran live support calls and tracked platform invites.",
+        "I traced the first BPO collection failure to a per-IP request limit on a floor that shared one IP. Engineering raised the limit from 150 to 6,000 requests. I moved recording to work from home so collection could continue.",
+        "I ran 6 supply channels in parallel and mapped contributors by language. I added Punjabi, Urdu and Dogri with a target of 2 recordings per language, each 5 to 15 minutes. I found replacement Sindhi recorders and got recordings the same night.",
+        "I reviewed vendor audio file by file and sent feedback. I flagged 28 of 81 recordings (35%) below 48 kHz before they counted toward payment. I set up an AI-assisted intake pipeline and live QC and payment tracker that handled 179 recordings and 16.33 hours across 20 repeated exports with zero duplicate downloads.",
+        "I compiled the delivery sheet with audio specs, speaker channels, topics, per-file echo and noise verdicts, segment-level transcripts and metadata. I launched a transcription audit with 28 native-language reviewers across 13 languages, wrote the reviewer guide from a screen recording, and caught a Hindi transcript attached to Marathi audio before review.",
+      ],
+      stats: ["74 samples delivered", "9.16 h", "14 languages", "74 speakers", "6 supply channels", "40x platform fix", "35% below spec flagged", "9 days"],
+    },
+    {
+      name: "Project Navarasa",
+      role: "Voice Casting · Data Quality & Automation",
+      summary:
+        "I ran audition screening and casting for an Indic conversational speech program. I built tools to assess audio and shortlist speakers by language. The casting work fed into Larva's studio pilot.",
       details: [
         "I built the audition pipeline to check duration, speech level and spoken language. It uses audio fingerprints to skip unchanged clips, measures technical metadata for the catalog, and gives reviewers per-language ranked shortlists with failure reasons. A separate metadata workflow flags uncertain cases for manual listening.",
         "I built the supply dashboard and automated the handoff from screening through Draft review to the delivery tracker. A scheduled laptop job and Google Apps Script apply incremental updates, prevent duplicate entries and log discrepancies for follow-up.",
         "On 14 Dec 2026, the dashboard showed 467 audition clips screened: 398 passed automated checks, 59 needed re-recording and 10 needed listening. Passing candidates covered all 30 casting slots across the broader 12-language program. The tracker reconciliation matched 380 eligible records to Draft and all 60 reviewer selections to the delivery tracker.",
       ],
-      stats: ["22 studio speakers", "11 Indic languages recorded", "467 auditions screened", "30/30 casting slots covered"],
+      stats: ["467 auditions screened", "30/30 casting slots covered", "12 casting languages"],
     },
     {
       name: "Snowflake",
