@@ -7,7 +7,7 @@ An impact-first, responsive portfolio built from Rahul's completed-work TSV.
 Opening `index.html` directly will show the main site, but browsers block the TSV archive when a page uses a `file://` URL. Start a tiny local server instead:
 
 ```powershell
-cd "C:\Users\pvrns\Downloads\Rahul deccanAI Portfolio"
+cd "C:\Users\pvrns\Documents\Personal\Records\Rahul Portfolio\Rahul deccanAI Portfolio"
 python -m http.server 8000
 ```
 
@@ -29,7 +29,9 @@ The archive section and the four live counters (contributions, projects, types o
 
 **Needs a manual edit — by design**
 
-The big headline numbers, the Full Scorecard section, and the seven project write-ups live in `portfolio.js` inside the `portfolio` object. These are written as sentences a reader understands, so they cannot be guessed from a raw TSV cell. Update them only when a result is strong enough to belong on the front page.
+The six featured impact numbers, additional headline metrics, full scorecard and ten project write-ups live in `portfolio.js` inside the `portfolio` object. Four projects (Larva, Navarasa, Snowflake and IronLegion) have featured case studies, with challenge, approach and outcome fields. The six other project highlights and detailed metrics are expandable. Update the curated figures and descriptions when the underlying project evidence changes.
+
+As of 18 Dec 2026, `node verify-data.js` reports 91 completed contributions across 17 projects, 13 work categories and 45 contributions with recorded impact.
 
 **Needs a redeploy**
 

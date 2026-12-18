@@ -3,7 +3,7 @@
 % --- Custom helper macros used throughout this file (not in base deedy-resume.cls) ---
 \makeatletter
 % \sectionspace: override if the class already defines it, else define fresh
-\@ifundefined{sectionspace}{\newcommand{\sectionspace}{\vspace{2pt}}}{\renewcommand{\sectionspace}{\vspace{2pt}}}
+\@ifundefined{sectionspace}{\newcommand{\sectionspace}{\vspace{0pt}}}{\renewcommand{\sectionspace}{\vspace{0pt}}}
 % tightitemize: override if the class already defines it, else define fresh
 \@ifundefined{tightitemize}{%
   \newenvironment{tightitemize}{%
@@ -21,16 +21,19 @@
 \makeatother
 % Bold bullet-text variant, used for Experience bullets
 \newenvironment{tightitemizebold}{%
-  \begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}\setlength{\parsep}{0pt}\setlength{\topsep}{0pt}\bfseries
+  \begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}\setlength{\parsep}{0pt}\setlength{\topsep}{0pt}
 }{%
   \end{itemize}
 }
+% Bullets sit closer to the margin so each wrapped line holds more text
+\setlength{\leftmargini}{1em}
 \usepackage{geometry}
-\geometry{hmargin=1.1cm, vmargin=0.4cm}
+\geometry{hmargin=0.85cm, vmargin=0.3cm}
 
-% Bold/prominent variant of \descript, used for Experience role-titles
+% Bold/prominent variant of \descript, used for Experience role-titles.
+% Color and font stay inside the group so they do not tint the bullets that follow.
 \newcommand{\descriptbold}[1]{%
-\color{subheadings}\raggedright\fontspec[Path = fonts/lato/]{Lato-Bol}\fontsize{11pt}{13pt}\selectfont\bfseries {#1 \\} \normalfont}
+{\color{subheadings}\raggedright\fontspec[Path = fonts/lato/]{Lato-Bol}\fontsize{11pt}{13pt}\selectfont\bfseries #1} \\}
 
 \begin{document}
 \small
@@ -50,7 +53,7 @@
 %	LEFT COLUMN
 %----------------------------------------------------------------------------------------
 
-\begin{minipage}[t]{0.30\textwidth} % The left column takes up 30% of the text width of the page
+\begin{minipage}[t]{0.31\textwidth} % The left column takes up 31% of the text width of the page
 
 %------------------------------------------------
 % Education
@@ -75,7 +78,7 @@
 \sectionspace
 
 \subsection{AI / LLM PRODUCT}
-\textbullet{} LLM Evaluation \textbullet{} Agentic Workflow Eval \textbullet{} Golden Trajectories \textbullet{} HITL Design \textbullet{} RAG \textbullet{} Prompt Engineering \textbullet{} Model Benchmarking \textbullet{} Taxonomy Design \textbullet{} MCP Tools
+\textbullet{} LLM Evaluation \textbullet{} Agentic Workflow Eval \textbullet{} SFT/RLHF Data \textbullet{} RL Environments \textbullet{} Golden Trajectories \textbullet{} HITL Design \textbullet{} RAG \textbullet{} Prompt Engineering \textbullet{} Model Benchmarking \textbullet{} Taxonomy Design \textbullet{} MCP Tools
 \sectionspace
 
 \subsection{DATA \& ANALYTICS}
@@ -112,27 +115,30 @@ McKinsey Forward Program -- \href{https://www.credly.com/badges/6929d672-8aca-42
 %----------------------------------------------------------------------------------------
 
 \end{minipage} % The end of the left column
-\hspace{0.03\textwidth}
+\hspace{0.02\textwidth}
 %
 %----------------------------------------------------------------------------------------
 %	RIGHT COLUMN
 %----------------------------------------------------------------------------------------
 %
-\begin{minipage}[t]{0.63\textwidth} % The right column takes up 63% of the text width of the page
+\begin{minipage}[t]{0.66\textwidth} % The right column takes up 66% of the text width of the page
 
 %------------------------------------------------
 % Professional Experience
 %------------------------------------------------
 
 \section{Experience}
-\runsubsection{Deccan AI} \descriptbold{| Technical Project Associate}
+\runsubsection{Deccan AI} \descriptbold{| Technical Project Associate \href{https://rahuldeccanaiportfolio.netlify.app/}{{\color{blue}(Portfolio)}}}
 \location{04/2026 – Present | Hyderabad, IN}
 \sectionspace
 \begin{tightitemizebold}
-\item \textbf{APM}, Snowflake agentic-data platform -- architected interface with ML/backend team, automated ingestion of 100GB+ G Suite/Jira/Slack data into a prompt-and-golden-answer pipeline; live in 2 days.
-\item Caught a golden-trajectory contamination bug before client delivery on ByteDance program; authored SOP/rubric now scaling HITL review to 100k+ tasks.
+\item \textbf{APM}, Snowflake agentic-data platform -- architected interface with ML/backend team, automated prompt/golden-answer generation from 100GB of G Suite/Jira/Slack data; built chat evaluation environment in 2 days.
+\item Owned \textbf{SFT/RLHF and RL-environment data} delivery -- multi-turn tool-call trajectories, golden answers and agentic-trace/SQL/end-state verifiers shipped as model training and eval data.
+\item \textbf{APM}, Browser Gym -- led 2 members and shipped a JSON-schema prompt-and-verifier pipeline across 7 cloned SaaS environments; benchmarks broke Qwen, LunaGPT and Sol on 50--70\% of tasks.
 \item Built multi-suite synthetic benchmarking env (90\% coherence); 200+ prompts stress-tested GPT-5.5/Qwen/Opus 4.6, surfacing an 80\% failure rate -- dataset positioned for sale to frontier labs.
-\item Led 50-person annotator team to 93\% accuracy across 600+ tools/9 platforms in 1.5 days, delivered KT for validation of tools, prompts and trajectories.
+\item Led 23 annotators to 93\% accuracy on 600+ tools/9 platforms in 1.5 days (50+ trained overall); caught golden-trajectory contamination (10/25) pre-delivery on ByteDance and authored an SOP/rubric designed for 100k-task HITL review.
+\item \textbf{Navarasa/Larva} -- automated screening of 467 auditions across 12 languages (30/30 casting slots covered); launched 6 speech collection channels in 9 days, diagnosed a platform bottleneck resolved by a 40x request-limit increase, and linked vendor QC to payment.
+\item Automated client-facing dataset documentation at 90\% output accuracy and supported delivery of 2,000 tasks in 72 hours.
 \end{tightitemizebold}
 
 \sectionspace 
@@ -166,16 +172,14 @@ McKinsey Forward Program -- \href{https://www.credly.com/badges/6929d672-8aca-42
 \descript{| Delivery Intelligence Layer}
 \vspace*{0mm}
 \begin{tightitemizebold}
-\item Architected a local-first RAG copilot (FastAPI, Redis, pgvector) centralizing fragmented delivery data with cited, AI-driven insights.
-\item Standardized tracking for a 5-member APM team, cutting manual reporting overhead ~60\%.
+\item Architected a local-first RAG copilot (FastAPI, Redis, pgvector) centralizing fragmented delivery data into cited, AI-driven insights; standardized tracking for a 5-member APM team, cutting manual reporting overhead ~60\%.
 \end{tightitemizebold}
 \sectionspace
 \runsubsection{Career Copilot} \href{https://careercopilot.in}{{\color{blue}| Project Link}}
 \descript{| AI Career Platform}
 \vspace*{0mm}
 \begin{tightitemizebold}
-\item Shipped AI career platform (Resume Analyzer, JD Matcher, Mock Interview) across 15+ roles, $\sim$2s latency, BYOK/zero-backend architecture.
-\item Full PM ownership -- roadmap, acceptance criteria for 6 issues, v0.1.0 shipped with mobile UI.
+\item Shipped v0.1.0 of an AI career platform (Resume Analyzer, JD Matcher, Mock Interview) across 15+ roles at $\sim$2s latency on a BYOK/zero-backend architecture; full PM ownership of roadmap and acceptance criteria.
 \end{tightitemizebold}
 
 \sectionspace 
@@ -184,8 +188,7 @@ McKinsey Forward Program -- \href{https://www.credly.com/badges/6929d672-8aca-42
 \descript{| PRD \& Process Optimization}
 \vspace*{0mm}
 \begin{tightitemizebold}
-\item PRD cutting a 9-step recharge workflow to 6 taps via "Quick Repeat" + recommendation engine.
-\item Targeted 35\% faster completion, 20\% less drop-off, to boost repeat-user retention.
+\item PRD cutting a 9-step recharge workflow to 6 taps via "Quick Repeat" + a recommendation engine, targeting 35\% faster completion and 20\% less drop-off.
 \end{tightitemizebold}
 
 \end{minipage} % The end of the right column

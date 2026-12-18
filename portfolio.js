@@ -1,15 +1,15 @@
 const portfolio = {
   headline: [
     { value: "~15", suffix: "", label: "Larva conversation samples being sent in the initial client batch" },
-    { value: "40", suffix: "x", label: "platform request-limit increase triggered by my Larva root cause analysis" },
+    { value: "40", suffix: "x", label: "platform request-limit increase triggered by my Larva root cause analysis", featured: true },
     { value: "6", suffix: "", label: "Larva supply channels set up and run in parallel within 9 days" },
     { value: "467", suffix: "", label: "Navarasa audition clips screened by the pipeline" },
-    { value: "30", suffix: "/30", label: "Navarasa casting slots with passing candidates at screening" },
-    { value: "50", suffix: "+", label: "people trained across AI evaluation programs" },
-    { value: "400", suffix: "+", label: "tools evaluated end to end" },
+    { value: "30", suffix: "/30", label: "Navarasa casting slots with passing candidates at screening", featured: true },
+    { value: "50", suffix: "+", label: "people trained across AI evaluation programs", featured: true },
+    { value: "600", suffix: "+", label: "tools evaluated end to end", featured: true },
     { value: "9", suffix: "", label: "enterprise platforms covered in a single validation push" },
-    { value: "2,000", suffix: " tasks", label: "delivered in 72 hours with my support" },
-    { value: "93", suffix: "%", label: "annotator accuracy reached after enablement" },
+    { value: "2,000", suffix: " tasks", label: "delivered in 72 hours with my support", featured: true },
+    { value: "93", suffix: "%", label: "annotator accuracy reached after enablement", featured: true },
     { value: "200", suffix: "+", label: "benchmark prompts authored for frontier-model testing" },
     { value: "100", suffix: "GB", label: "of live enterprise data turned into prompt pipelines" },
     { value: "4", suffix: "", label: "frontier models stress-tested against prompt sets" },
@@ -43,7 +43,7 @@ const portfolio = {
         { value: "380", label: "eligible Navarasa records reconciled to Draft on 14 Dec 2026" },
         { value: "60", label: "Navarasa reviewer selections reconciled to the delivery tracker on 14 Dec 2026" },
         { value: "2,000", label: "contributed to tasks delivered in 72 hours" },
-        { value: "400+", label: "tools validated across 9 platforms" },
+        { value: "600+", label: "tools validated across 9 platforms" },
         { value: "~100k", label: "task scale the quality rubric was designed to support" },
         { value: "100", label: "synthetic tasks put through pre-sanity checks" },
         { value: "30–50", label: "single-turn tasks I personally annotated and QC'd" },
@@ -76,7 +76,7 @@ const portfolio = {
         { value: "Same night", label: "delivery for new Sindhi and partner-language recordings" },
         { value: "5 min", label: "polling interval for Navarasa tracker changes" },
         { value: "2 days", label: "to architect and ship the chat evaluation environment" },
-        { value: "1.5 days", label: "to validate 400+ tools with a 23-person team" },
+        { value: "1.5 days", label: "to validate 600+ tools with a 23-person team" },
         { value: "2 days", label: "to build QC onboarding from scratch, mid-project" },
         { value: "72 hrs", label: "to clear a 2,000-task delivery backlog" },
         { value: "1 page", label: "research digests replacing full paper reads for stakeholders" },
@@ -105,6 +105,9 @@ const portfolio = {
     {
       name: "Project Larva",
       role: "APM · Multilingual Speech Data Operations",
+      challenge: "Launch multilingual speech collection to the client's audio specifications.",
+      approach: "Opened six parallel supply channels, diagnosed a shared-IP platform limit and tied vendor payment to QC approval.",
+      outcome: "Engineering raised the request limit 40x, while the team prepared the initial client sample batch.",
       summary:
         "I led the studio pilot and prepared the initial client batch for an enterprise AI client's two-speaker conversational speech dataset. About 15 samples are being sent in this first batch. I set up 6 recording channels, diagnosed a platform limit that engineering raised 40x, and tied vendor payments to QC approval.",
       details: [
@@ -120,6 +123,9 @@ const portfolio = {
     {
       name: "Project Navarasa",
       role: "Voice Casting · Data Quality & Automation",
+      challenge: "Identify suitable speakers across 12 languages and reconcile selections for delivery.",
+      approach: "Built automated audition checks, ranked shortlists and an incremental tracker handoff with duplicate prevention.",
+      outcome: "Screened 467 clips and identified passing candidates for all 30 casting slots on 14 Dec 2026.",
       summary:
         "I ran audition screening and casting for an Indic conversational speech program. I built tools to assess audio and shortlist speakers by language. The casting work fed into Larva's studio pilot.",
       details: [
@@ -132,6 +138,9 @@ const portfolio = {
     {
       name: "Snowflake",
       role: "APM · Platform & Evaluation Operations",
+      challenge: "Establish a repeatable evaluation workflow for enterprise tool use.",
+      approach: "Defined quality standards with ML and backend teams, designed the evaluation interface and automated prompt creation.",
+      outcome: "Built prompt pipelines from 100GB of enterprise data and established SOPs and rubrics for evaluation.",
       summary:
         "Architected the evaluation platform interface with the ML and backend teams, defined taxonomies and golden-answer standards, and automated prompt creation from 100GB of live G Suite, Jira and Slack data. Wrote the SOPs and rubrics used to judge trajectories and tool calls.",
       stats: ["APM role", "2-day build", "100GB data", "30–50 tasks QC'd", "4-person team"],
@@ -139,9 +148,12 @@ const portfolio = {
     {
       name: "IronLegion",
       role: "Operations Lead · Research & Benchmarking",
+      challenge: "Validate enterprise tools and identify capability gaps in frontier models.",
+      approach: "Led 23 annotators, trained a specialist prompt team and developed benchmark prompts and a synthetic database.",
+      outcome: "Validated 600+ tools across nine platforms in 1.5 days, with annotator accuracy reaching 93%.",
       summary:
-        "Led 23 annotators to 93% accuracy while validating 400+ tools across 9 platforms in a day and a half. Trained a 10-person prompt team, authored 200+ benchmark prompts where 80% defeated frontier models, and architected a synthetic database holding 90% coherence.",
-      stats: ["23 annotators", "400+ tools", "9 platforms", "93% accuracy", "200+ prompts", "80% break rate", "4 models"],
+        "Led 23 annotators to 93% accuracy while validating 600+ tools across 9 platforms in a day and a half. Trained a 10-person prompt team, authored 200+ benchmark prompts where 80% defeated frontier models, and architected a synthetic database holding 90% coherence.",
+      stats: ["23 annotators", "600+ tools", "9 platforms", "93% accuracy", "200+ prompts", "80% break rate", "4 models"],
     },
     {
       name: "GT Bytedance",
@@ -189,9 +201,11 @@ const portfolio = {
 };
 
 const headlineGrid = document.querySelector("#metric-grid");
+const additionalMetricGrid = document.querySelector("#additional-metric-grid");
 const liveStrip = document.querySelector("#live-strip");
 const scorecardGrid = document.querySelector("#scorecard-grid");
 const projectList = document.querySelector("#project-list");
+const otherProjects = document.querySelector("#other-projects");
 const archiveList = document.querySelector("#archive-list");
 const projectFilter = document.querySelector("#project-filter");
 const searchInput = document.querySelector("#search-input");
@@ -202,23 +216,25 @@ let contributions = [];
 let visibleLimit = 12;
 
 function renderHeadline() {
-  headlineGrid.innerHTML = portfolio.headline
+  const renderMetrics = (metrics) => metrics
     .map(
       (metric) => `
-        <article class="metric reveal">
+        <article class="metric">
           <div class="metric-number">${metric.value}<em>${metric.suffix}</em></div>
           <p>${metric.label}</p>
         </article>
       `,
     )
     .join("");
+  headlineGrid.innerHTML = renderMetrics(portfolio.headline.filter((metric) => metric.featured));
+  additionalMetricGrid.innerHTML = renderMetrics(portfolio.headline.filter((metric) => !metric.featured));
 }
 
 function renderScorecard() {
   scorecardGrid.innerHTML = portfolio.scorecard
     .map(
       (group) => `
-        <article class="score-group reveal">
+        <article class="score-group">
           <h3>${group.theme}</h3>
           <dl>
             ${group.items
@@ -239,27 +255,39 @@ function renderScorecard() {
 }
 
 function renderProjects() {
-  projectList.innerHTML = portfolio.projects
+  const renderList = (projects) => projects
     .map(
-      (project, index) => `
-        <article class="project reveal">
-          <span class="project-index">${String(index + 1).padStart(2, "0")}</span>
-          <div>
+      (project) => `
+        <article class="project">
+          <div class="project-heading">
             <h3>${project.name}</h3>
             <span class="project-role">${project.role}</span>
           </div>
           <div class="project-copy">
-            <p>${project.summary}</p>
-            ${(project.details ?? []).map((detail) => `<p>${detail}</p>`).join("")}
+            ${project.challenge ? `
+              <dl class="case-study">
+                <div><dt>Challenge</dt><dd>${project.challenge}</dd></div>
+                <div><dt>My approach</dt><dd>${project.approach}</dd></div>
+                <div><dt>Outcome</dt><dd>${project.outcome}</dd></div>
+              </dl>
+            ` : `<p>${project.summary}</p>`}
             <div class="project-tags">
               ${project.stats.map((stat) => `<span>${stat}</span>`).join("")}
             </div>
+            ${project.challenge ? `
+              <details class="project-details">
+                <summary>Read project details</summary>
+                <p>${project.summary}</p>
+                ${(project.details ?? []).map((detail) => `<p>${detail}</p>`).join("")}
+              </details>
+            ` : ""}
           </div>
-          <span class="project-arrow">↗</span>
         </article>
       `,
     )
     .join("");
+  projectList.innerHTML = renderList(portfolio.projects.filter((project) => project.challenge));
+  otherProjects.innerHTML = renderList(portfolio.projects.filter((project) => !project.challenge));
 }
 
 function parseTsv(text) {
